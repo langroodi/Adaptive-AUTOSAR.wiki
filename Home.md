@@ -40,7 +40,7 @@ The project does not cover fully the AUTOSAR Adaptive standard. Following table 
 
 ### User Application
 
-A [sample of LIB bus communication](https://github.com/langroodi/LINBus) is part of the scope.
+A [sample of LIN bus communication](https://github.com/langroodi/LINBus) is part of the scope.
 
 ### Communication Management
 
