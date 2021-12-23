@@ -111,13 +111,13 @@ It is barely implemented partly based on R21-11 and partly based on R20-11 (whic
 |`ErrorDomain`|R21-11|Lacking `SupportData`|-|
 |`ErrorCode`|R21-11|Incompatible constructor|-|
 |`Exception`|-|-|`std::exception`|
-|`Result`|R20-11|Fully compatible|-|
+|`Result`|R20-11|Incompatible noexcept specifiers and lacking non-member swap method|-|
 |`Future`|R21-11 (planned)|Unknown|`std::future`|
 |`Promise`|R21-11 (planned)|Unknown|`std::promise`|
 |`Array`|-|-|`std::array`|
 |`Vector`|-|-|`std::vector`|
 |`Map`|-|-|`std::map`|
-|`Optional`|R20-11|Fully compatible|-|
+|`Optional`|C++17 |Some constructor overloads are missing|-|
 |`Variant`|-|-|Out of scope|
 |`StringView`|-|-|`std::string`|
 |`String`|-|-|`std::string`|
