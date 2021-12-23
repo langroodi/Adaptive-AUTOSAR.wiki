@@ -123,7 +123,7 @@ It is barely implemented partly based on R21-11 and partly based on R20-11 (whic
 |`String`|-|-|`std::string`|
 |`Span`|-|-|Out of scope|
 |`SteadyClock`|-|-|`std::chrono::steady_clock`|
-|`InstanceSpecifier`|R20-11|Fully compatible except having a default constructor|-|
+|`InstanceSpecifier`|R21-11|Fully compatible except having a default constructor|-|
 |`ScaleLinearAndTexttable`|-|-|Out of scope|
 |`Byte`|-|-|`uint8_t`|
 
