@@ -168,7 +168,7 @@ Following is the project timeline and its specified milestones within 4 years:
 |Break|May 2022|December 2022|-|
 |Implementing LIN bus Adaptive Application|January 2023|March 2023|To do|
 |Implementing RESTful|April 2023|May 2023|To do|
-|Finalizing ARA Core|June 2023|June 2023|To do|
+|Finalizing ARA Core (ara::core::Future/Promise implementation)|June 2023|June 2023|To do|
 |Implementing PHM|July 2023|August 2023|To do|
 |Implementing E2E communication protection|September 2023|September 2023|To do|
 |Researching about dedicated memory allocator|October 2023|December 2023|To do|
