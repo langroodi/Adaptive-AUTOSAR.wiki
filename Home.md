@@ -111,7 +111,7 @@ It is barely implemented partly based on R21-11 and partly based on R20-11 (whic
 |`ErrorDomain`|R21-11|Lacking `SupportData`|-|
 |`ErrorCode`|R21-11|Incompatible constructor|-|
 |`Exception`|-|-|`std::exception`|
-|`Result`|R20-11|Incompatible noexcept specifiers and lacking non-member swap method|-|
+|`Result`|R20-11|Incompatible noexcept specifiers, dedicated specialized global (in)equality operator, and lacking non-member swap method|-|
 |`Future`|R21-11 (planned)|Unknown|`std::future`|
 |`Promise`|R21-11 (planned)|Unknown|`std::promise`|
 |`Array`|-|-|`std::array`|
