@@ -109,7 +109,7 @@ It is barely implemented partly based on R21-11 and partly based on R20-11 (whic
 | Data type | Implementation revision | Compatibility | Replaced alternative |
 |-----------|-------------------------|---------------|-------------|
 |`ErrorDomain`|R21-11|Lacking `SupportData`|-|
-|`ErrorCode`|R21-11|Incompatible constructor|-|
+|`ErrorCode`|R21-11|Incompatible constructors|-|
 |`Exception`|-|-|`std::exception`|
 |`Result`|R20-11|Incompatible noexcept specifiers, dedicated specialized global (in)equality operator, and lacking non-member swap method|-|
 |`Future`|R21-11 (planned)|Unknown|`std::future`|
@@ -123,7 +123,7 @@ It is barely implemented partly based on R21-11 and partly based on R20-11 (whic
 |`String`|-|-|`std::string`|
 |`Span`|-|-|Out of scope|
 |`SteadyClock`|-|-|`std::chrono::steady_clock`|
-|`InstanceSpecifier`|R20-11|Fully compatible|-|
+|`InstanceSpecifier`|R20-11|Fully compatible except having a default constructor|-|
 |`ScaleLinearAndTexttable`|-|-|Out of scope|
 |`Byte`|-|-|`uint8_t`|
 
