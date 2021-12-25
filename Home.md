@@ -133,6 +133,8 @@ The development is in progress based on R21-11:
 
 - Function Group execution state control is out of scope.
 
+- Deterministic Client class `noexcept` specifiers are not aligned with the standard.
+
 ### Identity Access Management
 
 Out of scope
