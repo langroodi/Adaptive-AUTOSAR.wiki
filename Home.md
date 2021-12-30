@@ -109,7 +109,7 @@ It is barely implemented partly based on R21-11 and partly based on R20-11 (whic
 | Data type | Implementation revision | Compatibility | Replaced alternative |
 |-----------|-------------------------|---------------|-------------|
 |`ErrorDomain`|R21-11|Lacking `SupportData`|-|
-|`ErrorCode`|R21-11|Incompatible constructors|-|
+|`ErrorCode`|R21-11|Lacking `SupportData`|-|
 |`Exception`|-|-|`std::exception`|
 |`Result`|R20-11|Incompatible noexcept specifiers, dedicated specialized global (in)equality operator, and lacking non-member swap method|-|
 |`Future`|R21-11 (planned)|Unknown|`std::future`|
@@ -131,9 +131,18 @@ It is barely implemented partly based on R21-11 and partly based on R20-11 (whic
 
 The development is in progress based on R21-11:
 
-- Function Group execution state control is out of scope.
+- Deterministic Client class:
+   - `noexcept` specifiers are not aligned with the standard.
 
-- Deterministic Client class `noexcept` specifiers are not aligned with the standard.
+- Function Group class:
+   - `noexcept` specifiers are not aligned with the standard.
+   - No ARXML meta-model validation mechanism is implemented.
+   - `GetInstance` method is not aligned with the standard.
+
+- Function Group State class:
+   - `noexcept` specifiers are not aligned with the standard.
+   - No ARXML meta-model validation mechanism is implemented.
+   - `GetFunctionGroup` and `GetState` methods are not aligned with the standard.
 
 ### Identity Access Management
 
