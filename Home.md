@@ -144,6 +144,9 @@ The development is in progress based on R21-11:
    - No ARXML meta-model validation mechanism is implemented.
    - `GetFunctionGroup` and `GetState` methods are not aligned with the standard.
 
+- Exec Exception class:
+   - `MakeErrorCode` method does not consider manufacture specific _SupportData_.
+
 ### Identity Access Management
 
 Out of scope
