@@ -153,6 +153,11 @@ The development is in progress based on R21-11:
 - Exec Exception class:
    - `MakeErrorCode` method does not consider manufacture specific _SupportData_.
 
+- State Client class:
+   - The class constructor takes IPC abstraction layer as well which is not aligned with the standard.
+   - `noexcept` and `const` specifiers are not aligned with the standard.
+   - _Undefined Function Group State_ concept is not implemented.
+
 ### Identity Access Management
 
 Out of scope
