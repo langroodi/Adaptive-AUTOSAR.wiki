@@ -131,6 +131,9 @@ It is barely implemented partly based on R21-11 and partly based on R20-11 (whic
 
 The development is in progress based on R21-11:
 
+- Execution Client class:
+   - There is no default constructor and the object owner should pass the Instance Identifier and the Communication Layer (e.g., FIFO IPC).
+
 - Deterministic Client class:
    - `noexcept` specifiers are not aligned with the standard.
 
