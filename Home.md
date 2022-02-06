@@ -186,8 +186,8 @@ Following is the project timeline and its specified milestones within 4 years:
 |Doxygenizing|September 2021|September 2021|Done|
 |Integrating Async-BSD-Socket-Lib|October 2021|October 2021|Done|
 |Implementing SOME/IP|October 2021|December 2021|Done|
-|Finalizing EM and SM|December 2021|January 2022|In progress|
-|Developing CAN OBD-II Linux Driver|January 2022|February 2022|To do|
+|Finalizing EM and SM|December 2021|January 2022|Almost done|
+|Developing CAN OBD-II Linux Driver|January 2022|February 2022|In progress|
 |Implementing DoIP of DM|February 2022|March 2022|To do|
 |Developing LIN bus bare-metal hardware interface|March 2022|May 2022|To do|
 |Break|May 2022|December 2022|-|
