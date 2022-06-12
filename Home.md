@@ -186,13 +186,13 @@ Following is the project timeline and its specified milestones within 4 years:
 |Doxygenizing|September 2021|September 2021|Done|
 |Integrating Async-BSD-Socket-Lib|October 2021|October 2021|Done|
 |Implementing SOME/IP|October 2021|December 2021|Done|
-|Finalizing EM and SM|December 2021|January 2022|Almost done|
-|Developing CAN OBD-II Linux Driver|January 2022|February 2022|In progress|
-|Implementing DoIP of DM|February 2022|March 2022|To do|
-|Developing LIN bus bare-metal hardware interface|March 2022|May 2022|To do|
-|Break|May 2022|December 2022|-|
-|Implementing LIN bus Adaptive Application|January 2023|March 2023|To do|
-|Implementing RESTful|April 2023|May 2023|To do|
+|Implementing EM and SM|December 2021|January 2022|Done|
+|Developing CAN OBD-II Linux Driver|January 2022|February 2022|Done|
+|Implementing DoIP and USD within DM|February 2022|August 2022|In progress|
+|Integrating DM with EM and SM|September 2022|November 2022|To do|
+|Developing LIN bus bare-metal hardware interface|November 2022|December 2022|To do|
+|Implementing RESTful|January 2023|March 2023|To do|
+|Implementing LIN bus Adaptive Application|April 2023|May 2023|To do|
 |Finalizing ARA Core (ara::core::Future/Promise implementation)|June 2023|June 2023|To do|
 |Implementing PHM|July 2023|August 2023|To do|
 |Implementing E2E communication protection|September 2023|September 2023|To do|
