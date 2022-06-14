@@ -196,5 +196,4 @@ Following is the project timeline and its specified milestones within 4 years:
 |Finalizing ARA Core (ara::core::Future/Promise implementation)|June 2023|June 2023|To do|
 |Implementing PHM|July 2023|August 2023|To do|
 |Implementing E2E communication protection|September 2023|September 2023|To do|
-|Researching about dedicated memory allocator|October 2023|December 2023|To do|
-|Aligning with MISRA certification|December 2023|January 2024|To do|
+|Investigating LIN bus AA integration with [OpenAMP](https://github.com/OpenAMP/open-amp)|October 2023|January 2024|To do|
