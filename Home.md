@@ -192,7 +192,7 @@ Following is the project timeline and its specified milestones within 4 years:
 |Integrating DM with EM and SM|September 2022|November 2022|To do|
 |Developing LIN bus bare-metal hardware interface|November 2022|December 2022|To do|
 |Implementing RESTful|January 2023|March 2023|To do|
-|Implementing LIN bus Adaptive Application|April 2023|May 2023|To do|
+|Implementing LIN bus and CAN bus Adaptive Application|April 2023|May 2023|To do|
 |Finalizing ARA Core (ara::core::Future/Promise implementation)|June 2023|June 2023|To do|
 |Implementing PHM|July 2023|August 2023|To do|
 |Implementing E2E communication protection|September 2023|September 2023|To do|
