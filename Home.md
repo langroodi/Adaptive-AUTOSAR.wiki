@@ -188,7 +188,7 @@ Following is the project timeline and its specified milestones within 4 years:
 |Implementing SOME/IP|October 2021|December 2021|Done|
 |Implementing EM and SM|December 2021|January 2022|Done|
 |Developing CAN OBD-II Linux Driver|January 2022|February 2022|Done|
-|Implementing DoIP and USD within DM|February 2022|August 2022|In progress|
+|Implementing DoIP and UDS within DM|February 2022|August 2022|In progress|
 |Integrating DM with EM and SM|September 2022|November 2022|To do|
 |Developing LIN bus bare-metal hardware interface|November 2022|December 2022|To do|
 |Implementing RESTful|January 2023|March 2023|To do|
