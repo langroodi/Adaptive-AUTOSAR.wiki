@@ -74,7 +74,7 @@ Out of scope
 
 ### Diagnostics
 
-Interfaces are partially defined based on R20-11 and the plan is to at last enable the functional cluster to communicate with OBD-II and DoIP.
+Interfaces are partially defined based on R21-11 and the plan is to at last enable the functional cluster to communicate with OBD-II, UDS and DoIP.
 
 ### State Management
 
