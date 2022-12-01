@@ -66,7 +66,7 @@ Partially implemented based on R20-11:
 
 ### RESTful
 
-Fully implementation is not part of the plan, and the scope is limited to an integration with Volvo [Extended Vehicle](https://developer.volvocars.com/volvo-api/extended-vehicle/) and [Connected Vehicle](https://developer.volvocars.com/volvo-api/connected-vehicle/) APIs.
+Fully implementation is not part of the plan, and the scope is limited to an integration with Volvo [Extended Vehicle](https://developer.volvocars.com/apis/extended-vehicle/overview/) and [Connected Vehicle](https://developer.volvocars.com/apis/connected-vehicle/overview/) APIs.
 
 ### Time Synchronization
 
