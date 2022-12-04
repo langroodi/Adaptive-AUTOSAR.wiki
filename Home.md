@@ -64,9 +64,9 @@ Partially implemented based on R20-11:
 
 - Secure Onboard Communication (`ara::com::secoc`) is out of scope.
 
-### RESTful
+### RESTful (Obsolete in R21-11)
 
-Fully implementation is not part of the plan, and the scope is limited to an integration with Volvo [Extended Vehicle](https://developer.volvocars.com/apis/extended-vehicle/overview/) API.
+Out of scope
 
 ### Time Synchronization
 
@@ -190,10 +190,10 @@ Following is the project timeline and its specified milestones within 4 years:
 |Developing CAN OBD-II Linux Driver|January 2022|February 2022|Done|
 |Implementing DoIP and UDS within DM|February 2022|August 2022|Done|
 |Integrating SM with EM via Execution Manifest|September 2022|November 2022|Partially Done|
-|Implementing ARA RESTful|December 2022|February 2023|In progress|
+|Implementing light-weight RESTful library|December 2022|February 2023|In progress|
 |Finalizing EM, SM, and DM integration via REST|March 2023|March 2023|To do|
 |Finalizing DoIP and UDS within DM|April 2023|May 2023|To do|
-|Developing Volvo Extended Vehicle Adaptive Application|June 2023|June 2023|To do|
+|Developing [Volvo Extended Vehicle](https://developer.volvocars.com/apis/extended-vehicle/overview/) APIAdaptive Application|June 2023|June 2023|To do|
 |Developing CAN Bus Adaptive Application|July 2023|July 2023|To do|
 |Integrating the Adaptive Applications with DM using SOME/IP SD|August 2023|August 2023|To do|
 |Implementing PHM|September 2023|October 2023|To do|
