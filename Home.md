@@ -184,16 +184,18 @@ Following is the project timeline and its specified milestones within 4 years:
 |Updating to R20-11|January 2021|May 2021|Done|
 |Launching the repository|May 2021|June 2021|Done|
 |Doxygenizing|September 2021|September 2021|Done|
-|Integrating Async-BSD-Socket-Lib|October 2021|October 2021|Done|
+|Integrating with Async-BSD-Socket-Lib|October 2021|October 2021|Done|
 |Implementing SOME/IP|October 2021|December 2021|Done|
 |Implementing EM and SM|December 2021|January 2022|Done|
 |Developing CAN OBD-II Linux Driver|January 2022|February 2022|Done|
 |Implementing DoIP and UDS within DM|February 2022|August 2022|Done|
-|Integrating DM with EM and SM|September 2022|November 2022|In progress|
-|Developing LIN bus bare-metal hardware interface|November 2022|December 2022|To do|
-|Implementing RESTful|January 2023|March 2023|To do|
-|Implementing LIN bus and CAN bus Adaptive Application|April 2023|May 2023|To do|
-|Finalizing ARA Core (ara::core::Future/Promise implementation)|June 2023|June 2023|To do|
-|Implementing PHM|July 2023|August 2023|To do|
-|Implementing E2E communication protection|September 2023|September 2023|To do|
-|Investigating LIN bus AA integration with [OpenAMP](https://github.com/OpenAMP/open-amp)|October 2023|January 2024|To do|
+|Integrating SM with EM via Execution Manifest|September 2022|November 2022|Partially Done|
+|Implementing ARA RESTful|December 2022|February 2023|In progress|
+|Finalizing EM, SM, and DM integration via REST|March 2023|March 2023|To do|
+|Finalizing DoIP and UDS within DM|April 2023|May 2023|To do|
+|Developing Volvo Extended Vehicle Adaptive Application|June 2023|June 2023|To do|
+|Developing CAN Bus Adaptive Application|July 2023|July 2023|To do|
+|Integrating the Adaptive Applications with DM using SOME/IP SD|August 2023|August 2023|To do|
+|Implementing PHM|September 2023|October 2023|To do|
+|Developing E2E communication protection library|November 2023|November 2023|To do|
+|Finalizing LIN bus RISC-V repository|December 2023|December 2023|To do|
