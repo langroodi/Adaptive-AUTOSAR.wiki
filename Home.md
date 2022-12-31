@@ -189,8 +189,8 @@ Following is the project timeline and its specified milestones within 4 years:
 |Implementing EM and SM|December 2021|January 2022|Done|
 |Developing CAN OBD-II Linux Driver|January 2022|February 2022|Done|
 |Implementing DoIP and UDS within DM|February 2022|August 2022|Done|
-|Integrating SM with EM via Execution Manifest|September 2022|January 2023|In progress|
-|Finalizing EM, SM, and DM integration via ara::com|January 2023|February 2023|To do|
+|Integrating SM with EM via Execution Manifest|September 2022|January 2023|Done|
+|Finalizing EM, SM, and DM integration via ara::com|January 2023|February 2023|In progress|
 |Finalizing DoIP and UDS within DM|March 2023|April 2023|To do|
 |Developing [Volvo Extended Vehicle](https://developer.volvocars.com/apis/extended-vehicle/overview/) API Adaptive Application|May 2023|June 2023|To do|
 |Developing CAN Bus Adaptive Application|July 2023|July 2023|To do|
