@@ -191,9 +191,7 @@ Following is the project timeline and its specified milestones within 4 years:
 |Implementing DoIP and UDS within DM|February 2022|August 2022|Done|
 |Integrating SM with EM via Execution Manifest|September 2022|January 2023|Done|
 |Finalizing EM, SM, and DM integration via ara::com|January 2023|February 2023|Done|
-|Finalizing DoIP and UDS within DM|March 2023|April 2023|In progress|
-|Finalizing [Volvo Extended Vehicle](https://developer.volvocars.com/apis/extended-vehicle/overview/) API Adaptive Application|May 2023|June 2023|To do|
-|Developing CAN Bus Adaptive Application|July 2023|August 2023|To do|
-|Implementing PHM|September 2023|October 2023|To do|
-|Developing E2E communication protection library|November 2023|November 2023|To do|
-|Finalizing LIN bus RISC-V repository|December 2023|January 2024|To do|
+|Finalizing DoIP and UDS within DM|February 2023|March 2023|Done|
+|Finalizing [Volvo Extended Vehicle](https://developer.volvocars.com/apis/extended-vehicle/overview/) API Adaptive Application|March 2023|April 2023|Done|
+|Implementing PHM|April 2023|May 2023|In progress|
+|Developing E2E communication protection library|May 2023|June 2023|To do|
