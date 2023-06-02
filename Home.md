@@ -46,7 +46,7 @@ A [sample of LIN bus communication](https://github.com/langroodi/LINBus) is part
 
 Partially implemented based on R20-11:
 
-- E2E communication protection (`ara::com::e2e`) implementation is not planned yet.
+- E2E communication protection (`ara::com::e2e`).
 
 - Raw data streaming (`ara::com::raw`) is out of scope.
 
@@ -86,7 +86,13 @@ Out of scope
 
 ### Platform Health Management
 
-It is part of the plan, but the scope is not determined yet.
+Partially implemented based on R22-11:
+
+- Alive Supervision is implemented.
+
+- Deadline Supervision is implemented.
+
+- Logical Supervision is out of scope.
 
 ### Log & Trace
 
@@ -193,5 +199,5 @@ Following is the project timeline and its specified milestones within 4 years:
 |Finalizing EM, SM, and DM integration via ara::com|January 2023|February 2023|Done|
 |Finalizing DoIP and UDS within DM|February 2023|March 2023|Done|
 |Finalizing [Volvo Extended Vehicle](https://developer.volvocars.com/apis/extended-vehicle/overview/) API Adaptive Application|March 2023|April 2023|Done|
-|Implementing PHM|April 2023|May 2023|In progress|
-|Developing E2E communication protection library|May 2023|June 2023|To do|
+|Implementing PHM|April 2023|May 2023|Done|
+|Developing E2E communication protection library|May 2023|June 2023|In progress|
