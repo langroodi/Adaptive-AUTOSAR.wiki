@@ -200,4 +200,4 @@ Following is the project timeline and its specified milestones within 4 years:
 |Finalizing DoIP and UDS within DM|February 2023|March 2023|Done|
 |Finalizing [Volvo Extended Vehicle](https://developer.volvocars.com/apis/extended-vehicle/overview/) API Adaptive Application|March 2023|April 2023|Done|
 |Implementing PHM|April 2023|May 2023|Done|
-|Developing E2E communication protection library|May 2023|June 2023|In progress|
+|Developing E2E communication protection library|May 2023|June 2023|Done|
