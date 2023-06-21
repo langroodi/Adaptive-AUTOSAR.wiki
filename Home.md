@@ -1,4 +1,4 @@
-Welcome to the Adaptive Runtime AUTOSAR Linux Simulator wiki! The project wiki consists of pages related to the project goal, the project scope and its alignment with the AUTOSAR Adaptive standard, the project timeline, and technical design documents. The aim of this project is to provide students/researchers in the automotive engineering a big picture of Adaptive Runtime AUTOSAR and an overview about how its interfaces should be implemented. This repository does not rely on any hardware requirement (e.g., an ECU emulator), but it is able to interact with some hardware interfaces (i.e., CAN bus, LIN bus, and Ethernet).
+Welcome to the Adaptive Runtime AUTOSAR Linux Simulator wiki! The project wiki consists of sections related to the project goal, the project scope and its alignment with the AUTOSAR Adaptive standard, and the project timeline. The aim of this project is to provide students/researchers in the automotive engineering a big picture of Adaptive Runtime AUTOSAR and an overview about how its interfaces should be implemented. This repository does not rely on any hardware requirement (e.g., an ECU emulator), but it is able to interact with some hardware interfaces (i.e., CAN bus and Ethernet).
 
 ## Project scope
 
@@ -40,13 +40,13 @@ The project does not cover fully the AUTOSAR Adaptive standard. Following table 
 
 ### User Application
 
-A [sample of LIN bus communication](https://github.com/langroodi/LINBus) is part of the scope.
+An Adaptive Application to interact with [Extended Vehicle RESTful API](https://developer.volvocars.com/apis/extended-vehicle/v1/overview/) is part of the scope.
 
 ### Communication Management
 
-Partially implemented based on R20-11:
+Partially implemented based on R20-11 and R22-11:
 
-- E2E communication protection (`ara::com::e2e`).
+- E2E communication protection (`ara::com::e2e`) is limited to _Profile11_ based on R22-11.
 
 - Raw data streaming (`ara::com::raw`) is out of scope.
 
@@ -64,9 +64,9 @@ Partially implemented based on R20-11:
 
 - Secure Onboard Communication (`ara::com::secoc`) is out of scope.
 
-### RESTful (Obsolete in R21-11)
+### RESTful
 
-Out of scope
+Out of scope (Obsolete in R21-11)
 
 ### Time Synchronization
 
@@ -74,11 +74,11 @@ Out of scope
 
 ### Diagnostics
 
-Interfaces are partially defined based on R21-11 and the plan is to at last enable the functional cluster to communicate with OBD-II, UDS and DoIP.
+Interfaces are partially defined based on R21-11 and the functional cluster (DM) is able to communicate with OBD-II, UDS, and DoIP.
 
 ### State Management
 
-The scope of the State Management is limited to control only the Power Mode via interaction with the Diagnostics functional cluster.The State Management development is in progress based on R21-11.
+The scope of the State Management (SM) is limited to the initialization of the Machine Function Group (_Machine FG_). The State Management development is based on R21-11.
 
 ### Persistency
 
@@ -110,7 +110,7 @@ Out of scope
 
 ### Core Types
 
-It is barely implemented partly based on R21-11 and partly based on R20-11 (which finally will migrate to R21-11 as well). The implementation scope is as follows:
+It is barely implemented partly based on R21-11 and partly based on R20-11. The implementation scope is as follows:
 
 | Data type | Implementation revision | Compatibility | Replaced alternative |
 |-----------|-------------------------|---------------|-------------|
@@ -118,8 +118,8 @@ It is barely implemented partly based on R21-11 and partly based on R20-11 (whic
 |`ErrorCode`|R21-11|Lacking `SupportData`|-|
 |`Exception`|-|-|`std::exception`|
 |`Result`|R20-11|Incompatible noexcept specifiers, dedicated specialized global (in)equality operator, and lacking non-member swap method|-|
-|`Future`|R21-11 (planned)|Unknown|`std::future`|
-|`Promise`|R21-11 (planned)|Unknown|`std::promise`|
+|`Future`|-|-|`std::future`|
+|`Promise`|-|-|`std::promise`|
 |`Array`|-|-|`std::array`|
 |`Vector`|-|-|`std::vector`|
 |`Map`|-|-|`std::map`|
@@ -141,7 +141,7 @@ The development is in progress based on R21-11:
    - In contrast with the standard, the structure keeps pointer to the Function Group in Undefined State instead of the Function Group itself.
 
 - Execution Client class:
-   - There is no default constructor same as the standard and the object owner should pass the Instance Identifier and the Communication Layer (e.g., FIFO IPC).
+   - There is no default constructor same as the standard and the object owner should pass the Instance Identifier and the Communication Layer (for remote procedure calling).
 
 - Deterministic Client class:
    - `noexcept` specifiers are not aligned with the standard.
