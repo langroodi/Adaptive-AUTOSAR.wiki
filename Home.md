@@ -118,7 +118,7 @@ It is barely implemented partly based on R21-11 and partly based on R20-11. The 
 |`ErrorCode`|R21-11|Lacking `SupportData`|-|
 |`Exception`|-|-|`std::exception`|
 |`Result`|R20-11|Incompatible noexcept specifiers, dedicated specialized global (in)equality operator, and lacking non-member swap method|-|
-|`Future`|-|-|`std::future`|
+|`Future`|-|-|`std::future` and `std::shared_future`|
 |`Promise`|-|-|`std::promise`|
 |`Array`|-|-|`std::array`|
 |`Vector`|-|-|`std::vector`|
